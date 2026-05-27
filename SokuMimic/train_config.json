@@ -1,0 +1,160 @@
+{
+    "OBJECT_SETTINGS": {
+        "BLOB_AMOUNT": 3,
+        "BLOB_PAD_VALUE": 0
+    },
+    "DATA_FILTER_SETTINGS": {
+        "DATA_FILTER_ACTIVE": false,
+        "VALID_CHARACTERS": [
+            "CIRNO"
+        ],
+        "VALID_OPPONENT_CHARACTERS": [
+            "SUIKA"
+        ],
+        "FORCIBLY_INCLUDED_TAGS": [
+            "HIT_ATTACKER_CLOSE"
+        ],
+        "REPLAY_BUFFER_FRACTION": 0.5,
+        "REPLAY_BUFFER_CONSIDER_CHARACTERS": false,
+        "REPLAY_BUFFER_CONSIDER_OPPONENT_CHARACTERS": false,
+        "REPLAY_BUFFER_CONSIDER_INCLUDED_TAGS": true
+    },
+    "DATA_SETTINGS": {
+        "DATA_DIRECTORY": "Example",
+        "DATA_SEQUENCE_LENGTH": 60,
+        "DATA_SEQUENCE_SPLIT_STEPS_DYNAMIC": {
+            "DEFAULT": 5
+        },
+        "REPLAY_SEQUENCE_PROCESS_BATCH_SIZE": 256,
+        "TARGET_NAMES": [
+            "fluury"
+        ],
+        "TARGET_CHARACTERS": [
+            "CIRNO"
+        ],
+        "TARGET_OPPONENT_CHARACTERS": [
+            "REIMU",
+            "MARISA",
+            "SAKUYA",
+            "ALICE",
+            "PATCHOULI",
+            "YOUMU",
+            "YUYUKO",
+            "YUKARI",
+            "SUIKA",
+            "REISEN",
+            "AYA",
+            "KOMACHI",
+            "IKU",
+            "TENSHI",
+            "SANAE",
+            "CIRNO",
+            "MEILING",
+            "UTSUHO",
+            "SUWAKO",
+            "REMILIA"
+        ],
+        "EXPORT_STRINGFILE": false,
+        "LABEL_SMOOTHING_SIZE": 1,
+        "LABEL_SMOOTHING_SIGMA": 1.0,
+        "TAGGING_SEQUENCE_TAG_THRESHOLD": 16,
+        "TAGGING_SEQUENCE_TAG_AMOUNT": 10,
+        "TAGGING_LEAD_TO_RANGE": 32,
+        "TAG_CARRYOVER_ACTIVE": true,
+        "TAG_CARRYOVER_TIMES": {
+            "OKI_ATTACKER": 16,
+            "OKI_DEFENDER": 16,
+            "PRESSURE_DEFENDER": 16,
+            "HIT_ATTACKER_CLOSE": 16,
+            "PRESSURE_ATTACKER_CLOSE": 16
+        },
+        "TAG_QUOTAS_ACTIVE": false,
+        "TAG_QUOTAS": {
+            "NEUTRAL_CLOSE": 0.125,
+            "NEUTRAL_FAR": 0.126,
+            "OKI_ATTACKER": 0.1,
+            "OKI_DEFENDER": 0.075,
+            "PRESSURE_ATTACKER_FAR": 0.01,
+            "PRESSURE_ATTACKER_CLOSE": 0.19,
+            "PRESSURE_DEFENDER": 0.125,
+            "HIT_ATTACKER_FAR": 0.05,
+            "HIT_ATTACKER_CLOSE": 0.15,
+            "HIT_DEFENDER": 0.05
+        },
+        "TAG_LOSS_WEIGHTS_ACTIVE": false,
+        "TAG_LOSS_ADD_WEIGHTS": {
+            "H_VERY_CLOSE_RANGE": 0,
+            "H_CLOSE_RANGE": 0,
+            "H_MID_RANGE": 0,
+            "H_LONG_RANGE": 0,
+            "H_VERY_LONG_RANGE": 0,
+            "V_CLOSE_RANGE": 0,
+            "V_MID_RANGE": 0,
+            "V_LONG_RANGE": 0,
+            "NEUTRAL_CLOSE": 0,
+            "NEUTRAL_FAR": 0,
+            "OKI_ATTACKER": 0,
+            "OKI_DEFENDER": 0,
+            "PRESSURE_ATTACKER_FAR": 0,
+            "PRESSURE_ATTACKER_CLOSE": 1,
+            "PRESSURE_DEFENDER": 0,
+            "HIT_ATTACKER_FAR": 0.25,
+            "HIT_ATTACKER_CLOSE": 1.25,
+            "HIT_DEFENDER": 0,
+            "MIDSCREEN_PLAYER": 0,
+            "MIDSCREEN_OPPONENT": 0,
+            "CORNERED_PLAYER": 0,
+            "CORNERED_OPPONENT": 0,
+            "CLOSE_CORNER_PLAYER": 0,
+            "CLOSE_CORNER_OPPONENT": 0,
+            "LEADS_TO_HIT_ATTACKER_FAR": 0.5,
+            "LEADS_TO_HIT_ATTACKER_CLOSE": 1,
+            "LEADS_TO_HIT_DEFENDER": 1,
+            "LEADS_TO_PRESSURE_ATTACKER_CLOSE": 1,
+            "LEADS_TO_PRESSURE_ATTACKER_FAR": 0.5,
+            "LEADS_TO_PRESSURE_DEFENDER": 1
+        },
+        "COLLECT_STATS": true
+    },
+    "MODEL_SETTINGS": {
+        "LSTM_LAYERS": 2,
+        "LSTM_HIDDEN_SIZE": 768,
+        "LSTM_DROPOUT_RATE": 0.25,
+        "PREDICTION_SEQUENCE_LENGTH": 10,
+        "MODEL_FOLDER_NAME": "MyModel",
+        "EXPERT_LSTM_LAYERS": 2,
+        "USE_SEED_MODEL": false,
+        "SEED_MODEL_FOLDER": "SomeOther_Folder",
+        "SEED_MODEL_FILE": "model.pth"
+    },
+    "TRAINING_SETTINGS": {
+        "RANDOM": true,
+        "RANDOM_SEED": 42,
+        "MAX_TRAINING_REPLAYS": 32,
+		"MAX_SAMPLES": -1,
+        "USE_TEST_REPLAYS": false,
+        "MAX_TEST_REPLAYS": 5,
+        "BATCH_SIZE": 1024,
+        "OPTIMIZER_LEARN_RATE": 0.0012,
+        "OPTIMIZER_WEIGHT_DECAY": 0.0001,
+        "MAX_EPOCHS": 8,
+        "EARLY_STOPPING_IMPROVEMENT_THRESHOLD": 0.005,
+        "EARLY_STOPPING_EPOCH_THRESHOLD": 32,
+        "LR_SCHEDULING_ACTIVE": true,
+        "MIN_LOSS_SNAPSHOT_SAVE_THRESHOLD": 0.1,
+        "AUTO_EVAL_ACTIVE": false,
+        "AUTO_EVAL_GAME_COUNT": 32,
+        "AUTO_EVAL_TPS": 99999,
+        "AUTO_EVAL_MAX_TIME_PER_GAME": 60,
+        "AUTO_EVAL_OPPONENT_CHARACTER": "RANDOM",
+        "USE_MIXED_PRECISION": false,
+        "GRADIENT_CLIPPING": false,
+        "GRADIENT_CLIPPING_MAX_NORM": 10.0,
+        "RECORD_RUN": true,
+        "RECORD_GRADIENTS": false
+    },
+    "INFERENCE_SETTINGS": {
+        "FORCE_CPU_DEVICE": false,
+        "ENABLE_MONITOR": true
+    }
+}

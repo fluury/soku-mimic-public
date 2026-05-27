@@ -1,0 +1,78 @@
+# Ignore HISOUTENSOKU Folder
+#
+#HISOUTENSOKU/**
+#!HISOUTENSOKU/
+#!HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/
+#!HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/modules/
+#!HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/SWRSToys.ini
+#!HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/modules/TrainingMod/
+#!HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/modules/SokuAITrainerVSCom/
+#!HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/modules/SokuAIOfflinePlayer/
+#!HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/modules/ReplayExport/
+#!HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/modules/DPadFix/
+#!HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/modules/ReplayInputView/
+#!HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/modules/VolumeChanger/
+#!HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/modules/WindowResizer/
+#!HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/modules/ATTRIBUTION.txt
+
+# Ignore tensorboard .bats 
+tensorboard
+
+# Ignore ModelData except examples
+ModelData/*
+!ModelData/data
+!ModelData/models
+ModelData/data/*
+!ModelData/data/Example
+ModelData/models/*
+!ModelData/models/model_folders_go_here.txt
+
+SokuMimic/runs
+/runs
+vs_buildtools.exe
+/runs_old
+/.idea
+/old_runs
+/old_runs2
+output.prof
+/CHAR_XML
+/build
+/dist
+launch.spec
+/python_embedded
+create_zip.bat
+install.bat
+profile_results.prof
+release.zip
+requirements.in
+*.zip
+requirements_cmd_command.txt
+HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/modules/WindowResizer/WindowResizer.ini
+useful_powershell_input.txt
+*.pyc
+log.txt
+log_error.txt
+/HISOUTENSOKU/directx
+HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/config123.dat
+HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/configex123.ini
+HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/d3d9.dll
+HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/desktop.ini
+/HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/dest
+HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/FOLDER ICON.ico
+HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/imgui.ini
+HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/profile/fluury.pf
+/HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/profile
+/HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/replay
+HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/score123.dat
+/HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/SokuFramedataEditor-0.3.3-64bits
+HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/th105a.dat
+HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/th105b.dat
+HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/th123.exe
+HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/th123a.dat
+HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/th123b.dat
+HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/th123c.dat
+HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/th123e.dat
+HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/th123e.dll
+HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/th123e.exe
+HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/th123e_readme.txt
+HISOUTENSOKU/Touhou 12.3 - Hisoutensoku/yukari.pat
